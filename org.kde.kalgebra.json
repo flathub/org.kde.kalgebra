@@ -36,8 +36,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/analitza-26.08.3.tar.xz",
-                    "sha256": "be6db3edb57da004f0264635f4ac4652c74a05ad2f27bee2bf28fdca7a92240f",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/analitza-26.12.0.tar.xz",
+                    "sha256": "055fdf0de10a799178c1d9eea810b6dd28331a67e955e63d5e28212e3f218f4f",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -111,8 +111,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kalgebra-26.08.3.tar.xz",
-                    "sha256": "7f8b73ac598e784dd053aaab4358db0560d5c30148e23f3fc684c7e8710bc376",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kalgebra-26.12.0.tar.xz",
+                    "sha256": "860f13b8751c858fc4e22e7958ecd035e980c189e619e24afb06cd48efce02e0",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
